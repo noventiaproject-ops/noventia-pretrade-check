@@ -1,0 +1,51 @@
+run 2026-12-02T07:19:09Z at faa5506
+test_coin_list_not_read_is_review_even_with_clean_price (test_check_offline.FailClosed) ... ok
+test_coingecko_price_down_is_review_not_allow (test_check_offline.FailClosed) ... ok
+test_jupiter_down_is_review (test_check_offline.FailClosed) ... ok
+test_missing_price_for_the_mint_is_review (test_check_offline.FailClosed) ... ok
+test_solana_down_is_review (test_check_offline.FailClosed) ... ok
+test_bad_inputs (test_check_offline.Inputs) ... ok
+test_lifecycle_and_tools_list (test_check_offline.Mcp) ... noventia-pretrade-check MCP server 0.1.0 on stdio (reads only)
+ok
+test_tools_call_input_error_is_tool_error (test_check_offline.Mcp) ... noventia-pretrade-check MCP server 0.1.0 on stdio (reads only)
+ok
+test_tools_call_structured (test_check_offline.Mcp) ... noventia-pretrade-check MCP server 0.1.0 on stdio (reads only)
+ok
+test_attribution_and_no_transaction (test_check_offline.Proofs) ... ok
+test_every_number_has_its_source (test_check_offline.Proofs) ... ok
+test_supplied_quote_transaction_is_dropped (test_check_offline.Proofs) ... ok
+test_jupiter_quote_never_sends_taker (test_check_offline.ReadOnly) ... ok
+test_key_from_env_goes_in_a_header_only (test_check_offline.ReadOnly) ... ok
+test_only_read_rpc_methods (test_check_offline.ReadOnly) ... ok
+test_decide (test_check_offline.Thresholds) ... ok
+test_gap_math (test_check_offline.Thresholds) ... ok
+test_allow_when_quote_matches_reference (test_check_offline.Verdicts) ... ok
+test_block_above_block_threshold (test_check_offline.Verdicts) ... ok
+test_impersonation_blocks_even_with_a_clean_price (test_check_offline.Verdicts) ... ok
+test_quote_far_above_reference_is_review (test_check_offline.Verdicts) ... ok
+test_quote_for_another_mint_blocks (test_check_offline.Verdicts) ... ok
+test_review_between_thresholds (test_check_offline.Verdicts) ... ok
+test_thin_reference_is_review (test_check_offline.Verdicts) ... ok
+test_token_2022_is_review (test_check_offline.Verdicts) ... ok
+test_1_mcp_fake_usdt_blocks (test_live.Live) ... skipped 'set PRETRADE_LIVE=1 for live tests'
+test_2_rest_normal_jup_allows (test_live.Live) ... skipped 'set PRETRADE_LIVE=1 for live tests'
+test_3_coingecko_down_is_review (test_live.Live) ... skipped 'set PRETRADE_LIVE=1 for live tests'
+test_fullwidth (test_normalise.Exact) ... ok
+test_punctuation_is_not_exact (test_normalise.Exact) ... ok
+test_trim_and_case (test_normalise.Exact) ... ok
+test_zero_width_and_nul (test_normalise.Exact) ... ok
+test_bridge_suffixes_stay_apart (test_normalise.Near) ... ok
+test_cyrillic_in_latin_word (test_normalise.Near) ... ok
+test_letterlike_e (test_normalise.Near) ... ok
+test_trailing_punctuation (test_normalise.Near) ... ok
+test_whole_cyrillic_word_left_alone (test_normalise.Near) ... ok
+test_copy_blocks (test_token_impersonation_offline.Evaluate) ... ok
+test_list_down_is_not_read (test_token_impersonation_offline.Evaluate) ... ok
+test_listed_mint_not_raised (test_token_impersonation_offline.Evaluate) ... ok
+test_near_match_reviews (test_token_impersonation_offline.Evaluate) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.013s
+
+OK (skipped=3)
+exit=0

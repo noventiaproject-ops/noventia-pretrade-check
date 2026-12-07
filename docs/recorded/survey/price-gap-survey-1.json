@@ -1,0 +1,1786 @@
+{
+ "survey": "price gap, Jupiter quote vs CoinGecko onchain price",
+ "startedAt": "2026-12-02T06:55:11.972Z",
+ "finishedAt": "2026-12-02T06:58:46.101Z",
+ "keyless": true,
+ "transactions": "none (quotes only)",
+ "attribution": {
+  "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+  "links": [
+   "https://www.coingecko.com/en/api",
+   "https://www.geckoterminal.com"
+  ]
+ },
+ "formula": "gapPct = 100 * (1 - outUi*price(mint) / (inUi*price(USDC)))",
+ "solana": {
+  "slot": 476475224,
+  "readAt": "2026-12-02T06:55:12.756Z",
+  "commitment": "finalized",
+  "method": "getMultipleAccounts",
+  "rpc": "https://api.mainnet-beta.solana.com"
+ },
+ "mintAccounts": {
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "8368190100105524",
+   "tokenProgram": "spl-token"
+  },
+  "So11111111111111111111111111111111111111112": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 9,
+   "supply": "0",
+   "tokenProgram": "spl-token"
+  },
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "6861485401304511",
+   "tokenProgram": "spl-token"
+  },
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "3839902953217527",
+   "tokenProgram": "spl-token"
+  },
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 5,
+   "supply": "8799426444485262301",
+   "tokenProgram": "spl-token"
+  },
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "998836273384500",
+   "tokenProgram": "spl-token"
+  },
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 9,
+   "supply": "985840287621827647",
+   "tokenProgram": "spl-token"
+  },
+  "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "9999957742380798",
+   "tokenProgram": "spl-token"
+  },
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "554997258104001",
+   "tokenProgram": "spl-token"
+  },
+  "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 9,
+   "supply": "1558131659024430",
+   "tokenProgram": "spl-token"
+  },
+  "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 9,
+   "supply": "7658428716337248",
+   "tokenProgram": "spl-token"
+  },
+  "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "74999495794130",
+   "tokenProgram": "spl-token"
+  },
+  "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "9999956783914072",
+   "tokenProgram": "spl-token"
+  },
+  "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 8,
+   "supply": "48762479086035933",
+   "tokenProgram": "spl-token"
+  },
+  "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 9,
+   "supply": "979930496090393336",
+   "tokenProgram": "spl-token"
+  },
+  "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 8,
+   "supply": "20561324372924772",
+   "tokenProgram": "spl-token"
+  },
+  "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "182619197518660",
+   "tokenProgram": "spl-token"
+  },
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+   "exists": true,
+   "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "isMint": true,
+   "decimals": 6,
+   "supply": "999998724721441",
+   "tokenProgram": "spl-token"
+  }
+ },
+ "coingeckoTokenRecords": {
+  "source": {
+   "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So,J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "fetchedAt": "2026-12-02T06:55:13.018Z",
+   "httpDate": "Wed, 02 Dec 2026 06:55:13 GMT",
+   "plan": "keyless"
+  },
+  "byMint": {
+   "So11111111111111111111111111111111111111112": {
+    "symbol": "SOL",
+    "name": "Wrapped SOL",
+    "coingeckoCoinId": "wrapped-solana"
+   },
+   "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+    "symbol": "JUP",
+    "name": "Jupiter",
+    "coingeckoCoinId": "jupiter-exchange-solana"
+   },
+   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+    "symbol": "USDT",
+    "name": "USDT",
+    "coingeckoCoinId": "tether"
+   },
+   "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+    "symbol": "Bonk",
+    "name": "Bonk",
+    "coingeckoCoinId": "bonk"
+   },
+   "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+    "symbol": "$WIF",
+    "name": "dogwifhat",
+    "coingeckoCoinId": "dogwifcoin"
+   },
+   "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+    "symbol": "JTO",
+    "name": "JITO",
+    "coingeckoCoinId": "jito-governance-token"
+   },
+   "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": {
+    "symbol": "PYTH",
+    "name": "Pyth Network",
+    "coingeckoCoinId": "pyth-network"
+   },
+   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+    "symbol": "RAY",
+    "name": "Raydium",
+    "coingeckoCoinId": "raydium"
+   },
+   "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": {
+    "symbol": "mSOL",
+    "name": "Marinade staked SOL (mSOL)",
+    "coingeckoCoinId": "msol"
+   },
+   "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": {
+    "symbol": "JitoSOL",
+    "name": "Jito Staked SOL",
+    "coingeckoCoinId": "jito-staked-sol"
+   },
+   "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": {
+    "symbol": "ORCA",
+    "name": "Orca",
+    "coingeckoCoinId": "orca"
+   },
+   "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": {
+    "symbol": "W",
+    "name": "Wormhole Token",
+    "coingeckoCoinId": "wormhole"
+   },
+   "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": {
+    "symbol": "RENDER",
+    "name": "Render Token",
+    "coingeckoCoinId": "render-token"
+   },
+   "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+    "symbol": "POPCAT",
+    "name": "POPCAT",
+    "coingeckoCoinId": "popcat"
+   },
+   "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": {
+    "symbol": "HNT",
+    "name": "Helium Network Token",
+    "coingeckoCoinId": "helium"
+   },
+   "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": {
+    "symbol": "JLP",
+    "name": "Jupiter Perps LP",
+    "coingeckoCoinId": "jupiter-perpetuals-liquidity-provider-token"
+   },
+   "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+    "symbol": "TRUMP",
+    "name": "OFFICIAL TRUMP",
+    "coingeckoCoinId": "official-trump"
+   }
+  }
+ },
+ "priceRounds": [
+  {
+   "sizeUsd": 100,
+   "source": {
+    "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So,J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+    "fetchedAt": "2026-12-02T06:55:13.297Z",
+    "httpDate": "Wed, 02 Dec 2026 06:55:13 GMT",
+    "plan": "keyless",
+    "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+    "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   "prices": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 0.9984914253986387,
+    "So11111111111111111111111111111111111111112": 72.38883999352198,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 0.24162249189246793,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 1.0033623487813224,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 2.1528892807260824e-06,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 0.13810466154065762,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 0.2289571461104139,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 0.05005049385811014,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.3662690804348863,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 102.67908032391526,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 95.35640095280274,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1.2594002123859418,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 0.009078605671487041,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 1.289965490401172,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 0.02827067961023319,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 0.20643506901924363,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3.68560272781079,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 0.8261859692532162
+   },
+   "reserves": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 314364257.4034146,
+    "So11111111111111111111111111111111111111112": 16104109722.195719,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 3425551.0965417926,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 90554261.77587503,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 1425641.5522619672,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 2715922.6571944035,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 784263.5617685119,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 667874.2335289996,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 7582632.674222825,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 1761195.95688734,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 4549786.589203611,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1520363.7093019122,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 479227.9257849737,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 428274.6033665141,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 4309782.646929038,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 206868.1647794098,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3153681.4950360344,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 4468301.7024276005
+   }
+  },
+  {
+   "sizeUsd": 1000,
+   "source": {
+    "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So,J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+    "fetchedAt": "2026-12-02T06:56:06.989Z",
+    "httpDate": "Wed, 02 Dec 2026 06:56:07 GMT",
+    "plan": "keyless",
+    "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+    "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   "prices": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 0.9984914253986387,
+    "So11111111111111111111111111111111111111112": 72.38883999352198,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 0.24162249189246793,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 1.0033623487813224,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 2.1528892807260824e-06,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 0.13810466154065762,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 0.2289571461104139,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 0.05005049385811014,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.3662690804348863,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 102.67908032391526,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 95.35640095280274,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1.2594002123859418,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 0.009078605671487041,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 1.289965490401172,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 0.02827067961023319,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 0.20643506901924363,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3.68560272781079,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 0.8261859692532162
+   },
+   "reserves": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 314364257.4034146,
+    "So11111111111111111111111111111111111111112": 16104109722.195719,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 3425551.0965417926,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 90554261.77587503,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 1425641.5522619672,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 2715922.6571944035,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 784263.5617685119,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 667874.2335289996,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 7582632.674222825,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 1761195.95688734,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 4549786.589203611,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1520363.7093019122,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 479227.9257849737,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 428274.6033665141,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 4309782.646929038,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 206868.1647794098,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3153681.4950360344,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 4468301.7024276005
+   }
+  },
+  {
+   "sizeUsd": 10000,
+   "source": {
+    "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So,J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+    "fetchedAt": "2026-12-02T06:57:00.019Z",
+    "httpDate": "Wed, 02 Dec 2026 06:57:00 GMT",
+    "plan": "keyless",
+    "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+    "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   "prices": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 0.9984914253986387,
+    "So11111111111111111111111111111111111111112": 72.38883999352198,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 0.24162249189246793,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 1.0040794370922992,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 2.1528892807260824e-06,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 0.13810466154065762,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 0.2289571461104139,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 0.04979153273739539,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.3635821372551944,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 102.67908032391526,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 95.35639878558315,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1.2593927288169706,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 0.009078605671487041,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 1.289965490401172,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 0.02827067961023319,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 0.20643506901924363,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3.678421657738355,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 0.8271445183189604
+   },
+   "reserves": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 314607280.85688037,
+    "So11111111111111111111111111111111111111112": 16104109722.195719,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 3423427.488339797,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 90575452.82935798,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 1425949.8726100295,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 2711089.3878106936,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 784296.5716391897,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 669436.7673070374,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 7584166.0410954105,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 1761558.6688321081,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 4534822.85914605,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1523044.9502178524,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 479251.1836157329,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 428285.925094396,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 4313666.253798533,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 207080.87961948718,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3162597.81110736,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 4471215.083719658
+   }
+  },
+  {
+   "sizeUsd": 100000,
+   "source": {
+    "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So,J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+    "fetchedAt": "2026-12-02T06:57:52.871Z",
+    "httpDate": "Wed, 02 Dec 2026 06:57:52 GMT",
+    "plan": "keyless",
+    "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+    "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   "prices": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 0.9984914253986387,
+    "So11111111111111111111111111111111111111112": 72.38883999352198,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 0.24162249189246793,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 1.0040794370922992,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 2.1528892807260824e-06,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 0.13810466154065762,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 0.2289571461104139,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 0.04979153273739539,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.3635821372551944,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 102.67908032391526,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 95.35639878558315,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1.2593927288169706,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 0.009078605671487041,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 1.289965490401172,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 0.02827067961023319,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 0.20643506901924363,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3.678421657738355,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 0.8271445183189604
+   },
+   "reserves": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 314607280.85688037,
+    "So11111111111111111111111111111111111111112": 16104109722.195719,
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 3423427.488339797,
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 90575452.82935798,
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 1425949.8726100295,
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 2711089.3878106936,
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 784296.5716391897,
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": 669436.7673070374,
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 7584166.0410954105,
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 1761558.6688321081,
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 4534822.85914605,
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": 1523044.9502178524,
+    "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": 479251.1836157329,
+    "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": 428285.925094396,
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 4313666.253798533,
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": 207080.87961948718,
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": 3162597.81110736,
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 4471215.083719658
+   }
+  }
+ ],
+ "rows": [
+  {
+   "token": "SOL (wrapped)",
+   "mint": "So11111111111111111111111111111111111111112",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 1.38052384,
+   "priceUsd": 72.38883999352198,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0855,
+   "jupiterPriceImpactPct": "-0.00015154437305458092",
+   "router": "metis",
+   "route": [
+    "Scorch"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:14.315Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 16104109722.195719
+  },
+  {
+   "token": "JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 413.874832,
+   "priceUsd": 0.24162249189246793,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1526,
+   "jupiterPriceImpactPct": "-0.00023795715621473569",
+   "router": "metis",
+   "route": [
+    "ZeroFi"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:17.497Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 3425551.0965417926
+  },
+  {
+   "token": "USDT",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 100.104094,
+   "priceUsd": 1.0033623487813224,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.5924,
+   "jupiterPriceImpactPct": "-0.000035665974703362345",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:20.666Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 90554261.77587503
+  },
+  {
+   "token": "BONK",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 46229367.76933,
+   "priceUsd": 2.1528892807260824e-06,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.3229,
+   "jupiterPriceImpactPct": "-0.001990013024433261",
+   "router": "metis",
+   "route": [
+    "Scorch",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:23.699Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 1425641.5522619672
+  },
+  {
+   "token": "WIF",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 721.491648,
+   "priceUsd": 0.13810466154065762,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.2081,
+   "jupiterPriceImpactPct": "-0.0015564363168425806",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:26.967Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 2715922.6571944035
+  },
+  {
+   "token": "JTO",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 433.107625799,
+   "priceUsd": 0.2289571461104139,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.6871,
+   "jupiterPriceImpactPct": "-0.002776191440688875",
+   "router": "metis",
+   "route": [
+    "Meteora DLMM",
+    "ZeroFi",
+    "Phoenix",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:30.219Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 784263.5617685119
+  },
+  {
+   "token": "PYTH",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 2001.949244,
+   "priceUsd": 0.05005049385811014,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3499,
+   "jupiterPriceImpactPct": "-0.0025269515594355287",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:33.250Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 667874.2335289996
+  },
+  {
+   "token": "RAY",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 73.267593,
+   "priceUsd": 1.3662690804348863,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.2545,
+   "jupiterPriceImpactPct": "-0.003155069079619633",
+   "router": "metis",
+   "route": [
+    "Phoenix",
+    "Raydium CLMM"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:36.651Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 7582632.674222825
+  },
+  {
+   "token": "mSOL",
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 0.971349559,
+   "priceUsd": 102.67908032391526,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.112,
+   "jupiterPriceImpactPct": "-0.0004549807922748925",
+   "router": "metis",
+   "route": [
+    "Phoenix",
+    "Raydium CLMM",
+    "Whirlpool",
+    "Manifest",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:39.880Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 1761195.95688734
+  },
+  {
+   "token": "JitoSOL",
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 1.050386431,
+   "priceUsd": 95.35640095280274,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3124,
+   "jupiterPriceImpactPct": "-0.00029351359673659944",
+   "router": "metis",
+   "route": [
+    "Phoenix",
+    "Scorch",
+    "Manifest"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:42.865Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 4549786.589203611
+  },
+  {
+   "token": "ORCA",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 79.393468,
+   "priceUsd": 1.2594002123859418,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1392,
+   "jupiterPriceImpactPct": "-0.0033685069482296682",
+   "router": "metis",
+   "route": [
+    "Scorch",
+    "Whirlpool",
+    "Whirlpool",
+    "Orca V2"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:46.126Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 1520363.7093019122
+  },
+  {
+   "token": "W",
+   "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 11026.271338,
+   "priceUsd": 0.009078605671487041,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.2544,
+   "jupiterPriceImpactPct": "-0.0025603376466226584",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "Whirlpool",
+    "Pump.fun Amm"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:49.163Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 479227.9257849737
+  },
+  {
+   "token": "RENDER",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 77.78303212,
+   "priceUsd": 1.289965490401172,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.489,
+   "jupiterPriceImpactPct": "0.00047102281615434076",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:52.328Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 428274.6033665141
+  },
+  {
+   "token": "POPCAT",
+   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 3545.656137835,
+   "priceUsd": 0.02827067961023319,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3896,
+   "jupiterPriceImpactPct": "-0.00012478360528365694",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:55.479Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 4309782.646929038
+  },
+  {
+   "token": "HNT",
+   "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 482.96056886,
+   "priceUsd": 0.20643506901924363,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.1494,
+   "jupiterPriceImpactPct": "-0.0003621210060738475",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:55:58.534Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 206868.1647794098
+  },
+  {
+   "token": "JLP",
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 27.189137,
+   "priceUsd": 3.68560272781079,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3598,
+   "jupiterPriceImpactPct": "-0.000519517036537474",
+   "router": "metis",
+   "route": [
+    "ZeroFi",
+    "Raydium CLMM",
+    "Raydium CLMM",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:01.511Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 3153681.4950360344
+  },
+  {
+   "token": "TRUMP",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "sizeUsd": 100,
+   "inUi": 100.0,
+   "outUi": 121.13,
+   "priceUsd": 0.8261859692532162,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.2271,
+   "jupiterPriceImpactPct": "0.0005459364163587636",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:04.755Z",
+   "priceFetchedAt": "2026-12-02T06:55:13.297Z",
+   "totalReserveUsd": 4468301.7024276005
+  },
+  {
+   "token": "SOL (wrapped)",
+   "mint": "So11111111111111111111111111111111111111112",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 13.805516005,
+   "priceUsd": 72.38883999352198,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0875,
+   "jupiterPriceImpactPct": "-0.0001909067941383006",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "Obsidian",
+    "Scorch"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:08.015Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 16104109722.195719
+  },
+  {
+   "token": "JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 4137.9809,
+   "priceUsd": 0.24162249189246793,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.134,
+   "jupiterPriceImpactPct": "0.0002263648703572251",
+   "router": "metis",
+   "route": [
+    "ZeroFi"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:11.125Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 3425551.0965417926
+  },
+  {
+   "token": "USDT",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 1001.037806,
+   "priceUsd": 1.0033623487813224,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.5921,
+   "jupiterPriceImpactPct": "-0.000004273194598669499",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:14.221Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 90554261.77587503
+  },
+  {
+   "token": "BONK",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 462328894.15257,
+   "priceUsd": 2.1528892807260824e-06,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.3153,
+   "jupiterPriceImpactPct": "-0.0022577772548034248",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:17.369Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 1425641.5522619672
+  },
+  {
+   "token": "WIF",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 7225.630145,
+   "priceUsd": 0.13810466154065762,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.0599,
+   "jupiterPriceImpactPct": "-0.0005556888149849954",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:20.390Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 2715922.6571944035
+  },
+  {
+   "token": "JTO",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 4325.347105704,
+   "priceUsd": 0.2289571461104139,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.8185,
+   "jupiterPriceImpactPct": "-0.004076427167027995",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "BisonFi",
+    "Manifest",
+    "Whirlpool",
+    "Whirlpool",
+    "Phoenix"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:23.479Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 784263.5617685119
+  },
+  {
+   "token": "PYTH",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 20043.908769,
+   "priceUsd": 0.05005049385811014,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.4723,
+   "jupiterPriceImpactPct": "-0.0004797017582128916",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:26.597Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 667874.2335289996
+  },
+  {
+   "token": "RAY",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 732.551639,
+   "priceUsd": 1.3662690804348863,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.2375,
+   "jupiterPriceImpactPct": "-0.0016895057059277633",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "Obsidian",
+    "Raydium CLMM"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:29.748Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 7582632.674222825
+  },
+  {
+   "token": "mSOL",
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 9.715705686,
+   "priceUsd": 102.67908032391526,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.0893,
+   "jupiterPriceImpactPct": "-0.001180369692007738",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "Phoenix",
+    "Raydium CLMM",
+    "Meteora"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:32.726Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 1761195.95688734
+  },
+  {
+   "token": "JitoSOL",
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 10.506050383,
+   "priceUsd": 95.35640095280274,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3333,
+   "jupiterPriceImpactPct": "-0.00011073583600962426",
+   "router": "metis",
+   "route": [
+    "Scorch",
+    "BisonFi",
+    "Hadron",
+    "BisonFi",
+    "Manifest"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:36.058Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 4549786.589203611
+  },
+  {
+   "token": "ORCA",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 794.003048,
+   "priceUsd": 1.2594002123859418,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1478,
+   "jupiterPriceImpactPct": "-0.003263775736585822",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:39.219Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 1520363.7093019122
+  },
+  {
+   "token": "W",
+   "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 110061.031685,
+   "priceUsd": 0.009078605671487041,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.071,
+   "jupiterPriceImpactPct": "-0.004365868535564011",
+   "router": "metis",
+   "route": [
+    "Pump.fun Amm",
+    "Manifest",
+    "Scorch",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:42.342Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 479227.9257849737
+  },
+  {
+   "token": "RENDER",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 778.23046775,
+   "priceUsd": 1.289965490401172,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.5407,
+   "jupiterPriceImpactPct": "0.00100469389118561",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:45.513Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 428274.6033665141
+  },
+  {
+   "token": "POPCAT",
+   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 35457.042954672,
+   "priceUsd": 0.02827067961023319,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3909,
+   "jupiterPriceImpactPct": "-0.00009223457955934297",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:48.535Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 4309782.646929038
+  },
+  {
+   "token": "HNT",
+   "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 4826.27948318,
+   "priceUsd": 0.20643506901924363,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.2181,
+   "jupiterPriceImpactPct": "-0.001031632450370481",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:51.479Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 206868.1647794098
+  },
+  {
+   "token": "JLP",
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 271.923871,
+   "priceUsd": 3.68560272781079,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3718,
+   "jupiterPriceImpactPct": "-0.0006033782098300672",
+   "router": "metis",
+   "route": [
+    "Manifest",
+    "GoonFi V2",
+    "Scorch",
+    "Whirlpool",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:54.492Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 3153681.4950360344
+  },
+  {
+   "token": "TRUMP",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "sizeUsd": 1000,
+   "inUi": 1000.0,
+   "outUi": 1208.844223,
+   "priceUsd": 0.8261859692532162,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0239,
+   "jupiterPriceImpactPct": "-0.001237604602686103",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:56:57.642Z",
+   "priceFetchedAt": "2026-12-02T06:56:06.989Z",
+   "totalReserveUsd": 4468301.7024276005
+  },
+  {
+   "token": "SOL (wrapped)",
+   "mint": "So11111111111111111111111111111111111111112",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 138.105972428,
+   "priceUsd": 72.38883999352198,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1244,
+   "jupiterPriceImpactPct": "-0.00023468006896256585",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:00.859Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 16104109722.195719
+  },
+  {
+   "token": "JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 41363.160036,
+   "priceUsd": 0.24162249189246793,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0937,
+   "jupiterPriceImpactPct": "-0.0004143574207036286",
+   "router": "metis",
+   "route": [
+    "ZeroFi",
+    "ZeroFi",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:03.909Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 3423427.488339797
+  },
+  {
+   "token": "USDT",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 10010.390974,
+   "priceUsd": 1.0040794370922992,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.6641,
+   "jupiterPriceImpactPct": "-0.0000029677804622161012",
+   "router": "metis",
+   "route": [
+    "Manifest",
+    "Deriverse",
+    "SolFi V2"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:07.035Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 90575452.82935798
+  },
+  {
+   "token": "BONK",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 4625905628.12534,
+   "priceUsd": 2.1528892807260824e-06,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.2589,
+   "jupiterPriceImpactPct": "-0.0017555749176980618",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:09.960Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 1425949.8726100295
+  },
+  {
+   "token": "WIF",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 72218.535305,
+   "priceUsd": 0.13810466154065762,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.1121,
+   "jupiterPriceImpactPct": "-0.0008394875585459737",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:12.994Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 2711089.3878106936
+  },
+  {
+   "token": "JTO",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 42892.127861787,
+   "priceUsd": 0.2289571461104139,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 1.647,
+   "jupiterPriceImpactPct": "-0.01239645784296307",
+   "router": "metis",
+   "route": [
+    "Meteora DLMM",
+    "BisonFi",
+    "Whirlpool",
+    "Manifest",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:16.094Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 784296.5716391897
+  },
+  {
+   "token": "PYTH",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 200188.160106,
+   "priceUsd": 0.04979153273739539,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.1726,
+   "jupiterPriceImpactPct": "-0.002153531496316646",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:19.147Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 669436.7673070374
+  },
+  {
+   "token": "RAY",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 7323.087767,
+   "priceUsd": 1.3635821372551944,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0072,
+   "jupiterPriceImpactPct": "-0.0019065897552076453",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:22.540Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 7584166.0410954105
+  },
+  {
+   "token": "mSOL",
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 97.180881342,
+   "priceUsd": 102.67908032391526,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.0648,
+   "jupiterPriceImpactPct": "-0.0009296348386329528",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "BisonFi",
+    "Meteora",
+    "Raydium CLMM"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:25.760Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 1761558.6688321081
+  },
+  {
+   "token": "JitoSOL",
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 105.082063216,
+   "priceUsd": 95.35639878558315,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3539,
+   "jupiterPriceImpactPct": "0.00015039204769710365",
+   "router": "metis",
+   "route": [
+    "Obsidian",
+    "BisonFi",
+    "Obsidian",
+    "Manifest"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:28.906Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 4534822.85914605
+  },
+  {
+   "token": "ORCA",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 7935.362733,
+   "priceUsd": 1.2593927288169706,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0884,
+   "jupiterPriceImpactPct": "-0.0038439410627116883",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:31.913Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 1523044.9502178524
+  },
+  {
+   "token": "W",
+   "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 1064307.175861,
+   "priceUsd": 0.009078605671487041,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 3.2298,
+   "jupiterPriceImpactPct": "-0.037200819556461234",
+   "router": "metis",
+   "route": [
+    "Pump.fun Amm",
+    "Obsidian",
+    "Whirlpool",
+    "Manifest"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:35.131Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 479251.1836157329
+  },
+  {
+   "token": "RENDER",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 7775.44883459,
+   "priceUsd": 1.289965490401172,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.4521,
+   "jupiterPriceImpactPct": "0.0001286703023618868",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:38.218Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 428285.925094396
+  },
+  {
+   "token": "POPCAT",
+   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 353883.712406755,
+   "priceUsd": 0.02827067961023319,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1965,
+   "jupiterPriceImpactPct": "-0.0020230122448443907",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:41.397Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 4313666.253798533
+  },
+  {
+   "token": "HNT",
+   "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 47920.28871187,
+   "priceUsd": 0.20643506901924363,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.9263,
+   "jupiterPriceImpactPct": "-0.008115235473705604",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:44.452Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 207080.87961948718
+  },
+  {
+   "token": "JLP",
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 2719.639473,
+   "priceUsd": 3.678421657738355,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.191,
+   "jupiterPriceImpactPct": "-0.0010477555236259703",
+   "router": "metis",
+   "route": [
+    "Manifest",
+    "GoonFi V2",
+    "Whirlpool",
+    "ZeroFi",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:47.669Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 3162597.81110736
+  },
+  {
+   "token": "TRUMP",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "sizeUsd": 10000,
+   "inUi": 10000.0,
+   "outUi": 12102.220679,
+   "priceUsd": 0.8271445183189604,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.2541,
+   "jupiterPriceImpactPct": "-0.0009992637158000698",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:50.638Z",
+   "priceFetchedAt": "2026-12-02T06:57:00.019Z",
+   "totalReserveUsd": 4471215.083719658
+  },
+  {
+   "token": "SOL (wrapped)",
+   "mint": "So11111111111111111111111111111111111111112",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 1381.874734489,
+   "priceUsd": 72.38883999352198,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.1834,
+   "jupiterPriceImpactPct": "-0.00021001374528274768",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:53.828Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 16104109722.195719
+  },
+  {
+   "token": "JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 411595.461377,
+   "priceUsd": 0.24162249189246793,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.399,
+   "jupiterPriceImpactPct": "-0.005283176140270637",
+   "router": "jupiterz",
+   "route": [
+    "JupiterZ"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:57:56.874Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 3423427.488339797
+  },
+  {
+   "token": "USDT",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 100102.680233,
+   "priceUsd": 1.0040794370922992,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.6629,
+   "jupiterPriceImpactPct": "-0.000016946193787763577",
+   "router": "metis",
+   "route": [
+    "Manifest",
+    "Deriverse",
+    "SolFi V2"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:00.014Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 90575452.82935798
+  },
+  {
+   "token": "BONK",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 45008480295.90572,
+   "priceUsd": 2.1528892807260824e-06,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 2.9553,
+   "jupiterPriceImpactPct": "-0.02893557294824481",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:03.335Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 1425949.8726100295
+  },
+  {
+   "token": "WIF",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 689448.521383,
+   "priceUsd": 0.13810466154065762,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 4.6401,
+   "jupiterPriceImpactPct": "-0.04612622000056497",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:06.580Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 2711089.3878106936
+  },
+  {
+   "token": "JTO",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 398830.290884615,
+   "priceUsd": 0.2289571461104139,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 8.547,
+   "jupiterPriceImpactPct": "-0.08168286673695759",
+   "router": "metis",
+   "route": [
+    "BisonFi",
+    "GoonFi V2",
+    "Whirlpool",
+    "Manifest",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:09.656Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 784296.5716391897
+  },
+  {
+   "token": "PYTH",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 1882455.461888,
+   "priceUsd": 0.04979153273739539,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 6.128,
+   "jupiterPriceImpactPct": "-0.06188997078287635",
+   "router": "metis",
+   "route": [
+    "Whirlpool",
+    "GoonFi V2",
+    "HumidiFi",
+    "Raydium CLMM",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:12.709Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 669436.7673070374
+  },
+  {
+   "token": "RAY",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 72623.818718,
+   "priceUsd": 1.3635821372551944,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.8218,
+   "jupiterPriceImpactPct": "-0.011087502917922423",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:15.689Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 7584166.0410954105
+  },
+  {
+   "token": "mSOL",
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 971.895541497,
+   "priceUsd": 102.67908032391526,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 0.0559,
+   "jupiterPriceImpactPct": "-0.0008474214859368337",
+   "router": "metis",
+   "route": [
+    "BisonFi",
+    "HumidiFi",
+    "GoonFi V2",
+    "Meteora",
+    "Raydium CLMM"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:18.726Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 1761558.6688321081
+  },
+  {
+   "token": "JitoSOL",
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 1051.002108594,
+   "priceUsd": 95.35639878558315,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.3712,
+   "jupiterPriceImpactPct": "0.0004162178553140489",
+   "router": "metis",
+   "route": [
+    "BisonFi",
+    "BinaryFi",
+    "GoonFi V2",
+    "Manifest"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:22.059Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 4534822.85914605
+  },
+  {
+   "token": "ORCA",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 76869.334199,
+   "priceUsd": 1.2593927288169706,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 3.0451,
+   "jupiterPriceImpactPct": "-0.035036921068975324",
+   "router": "metis",
+   "route": [
+    "Orca V2",
+    "BisonFi",
+    "GoonFi V2",
+    "Whirlpool"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:25.119Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 1523044.9502178524
+  },
+  {
+   "token": "W",
+   "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 6086774.044674,
+   "priceUsd": 0.009078605671487041,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 44.6571,
+   "jupiterPriceImpactPct": "-0.44937885933650146",
+   "router": "dflow",
+   "route": [
+    "BisonFi",
+    "Pump.fun AMM",
+    "Whirlpools"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:28.236Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 479251.1836157329
+  },
+  {
+   "token": "RENDER",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 73365.98459916,
+   "priceUsd": 1.289965490401172,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 5.2174,
+   "jupiterPriceImpactPct": "-0.05632567369845536",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:31.571Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 428285.925094396
+  },
+  {
+   "token": "POPCAT",
+   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 3314569.194508018,
+   "priceUsd": 0.02827067961023319,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 6.1533,
+   "jupiterPriceImpactPct": "-0.06527464722194806",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:34.723Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 4313666.253798533
+  },
+  {
+   "token": "HNT",
+   "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 305545.85479611,
+   "priceUsd": 0.20643506901924363,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 36.8293,
+   "jupiterPriceImpactPct": "-0.3675660581095365",
+   "router": "okx",
+   "route": [
+    "OKX DEX Router"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:37.872Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 207080.87961948718
+  },
+  {
+   "token": "JLP",
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 27169.573955,
+   "priceUsd": 3.678421657738355,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": -0.0921,
+   "jupiterPriceImpactPct": "-0.0009012269672032742",
+   "router": "metis",
+   "route": [
+    "Scorch",
+    "ZeroFi",
+    "Whirlpool",
+    "Perps"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:40.974Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 3162597.81110736
+  },
+  {
+   "token": "TRUMP",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "sizeUsd": 100000,
+   "inUi": 100000.0,
+   "outUi": 118056.172346,
+   "priceUsd": 0.8271445183189604,
+   "usdcPriceUsd": 0.9984914253986387,
+   "gapPct": 2.203,
+   "jupiterPriceImpactPct": "-0.02656642356378337",
+   "router": "metis",
+   "route": [
+    "HumidiFi",
+    "Whirlpool",
+    "Scorch",
+    "Meteora DLMM"
+   ],
+   "quoteFetchedAt": "2026-12-02T06:58:43.901Z",
+   "priceFetchedAt": "2026-12-02T06:57:52.871Z",
+   "totalReserveUsd": 4471215.083719658
+  }
+ ]
+}

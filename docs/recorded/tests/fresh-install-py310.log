@@ -1,0 +1,10 @@
+f1255ea pyproject: require setuptools 77 or newer for the SPDX license field
+Python 3.10.22
+install after 3.7 s (includes the Python 3.10 download by uv)
+
+OK (skipped=3)
+check_pretrade 200 of JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN  (paid in EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v)
+VERDICT: ALLOW   complete: True
+  pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+  pass   price_gap: The quote is within 2.0 % of CoinGecko's onchain price (-0.12 %).
+exit=0

@@ -1,0 +1,14 @@
+check_pretrade 200 of JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN  (paid in EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v)
+VERDICT: BLOCK   complete: True
+  block  price_gap: The quote gives 14.89 % less value than CoinGecko's onchain price (block above 5.0 %).
+  pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+  quote: TEST INPUT: manipulated quote (real Jupiter quote with outAmount lowered by 15.0 %; real quote 2026-12-02T07:08:26.453Z)
+  referencePriceUsd            0.241622 USD per token    https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v @ 2026-12-02T07:12:20.707Z | slot 476480029 JUPyiwrYJFsk..
+  payReferencePriceUsd         0.998491 USD per token    https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v @ 2026-12-02T07:12:20.707Z | slot 476480029 EPjFWdd5Aufq..
+  referenceReserveUsd       3.41956e+06 USD in pools     https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v @ 2026-12-02T07:12:20.707Z | slot 476480029 JUPyiwrYJFsk..
+  quoteInAmount                 48.3309 pay_mint tokens  Jupiter quote object supplied by the caller | slot 476480043 115WygV4kHko..
+  quoteOutAmount                169.986 mint tokens      Jupiter quote object supplied by the caller | slot 476480043 115WygV4kHko..
+  gapPct                        +14.890 %                from valuePaidUsd / valueReceivedUsd
+  transactions: none: no transaction was built, signed or sent
+  Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal. (https://www.coingecko.com/en/api, https://www.geckoterminal.com)
+exit=20

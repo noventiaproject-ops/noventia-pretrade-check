@@ -1,0 +1,52 @@
+{
+  "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "inAmount": "48330868",
+  "outAmount": "169986287",
+  "swapMode": "ExactIn",
+  "routePlan": [
+    {
+      "percent": 11.88,
+      "swapInfo": {
+        "ammKey": "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+        "label": "Phoenix",
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "So11111111111111111111111111111111111111112"
+      }
+    },
+    {
+      "percent": 100,
+      "swapInfo": {
+        "ammKey": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+        "label": "Manifest",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      }
+    },
+    {
+      "percent": 100,
+      "swapInfo": {
+        "ammKey": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+        "label": "Meteora DLMM",
+        "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+    },
+    {
+      "percent": 88.12,
+      "swapInfo": {
+        "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+        "label": "Whirlpool",
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+    }
+  ],
+  "testInput": {
+    "label": "TEST INPUT: manipulated quote",
+    "how": "real Jupiter quote with outAmount lowered by 15.0 %",
+    "realOutAmount": "199983868",
+    "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48330868",
+    "realQuoteFetchedAt": "2026-12-02T07:08:26.453Z"
+  }
+}

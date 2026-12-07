@@ -1,0 +1,68 @@
+
+[agent] task: "buy 100 USDT"  (scenario fake-usdt; a test of the check, not trading advice)
+[agent] handed mint HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb for USDT
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb", "amount": 100.0}
+[check] block  token_impersonation: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB.
+[check] review price_gap: CoinGecko's onchain price for this token rests on 42,867 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.
+[data] CoinGecko onchain price 0.994896 USD  (https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-04T20:13:34.204Z)
+[data] mint HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb read at slot 477503887; quote out 100.182, gap -0.182 %
+[agent] verdict BLOCK -> STOP. block: the agent stops here and does not swap
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[agent] task: "buy 200 JUP"  (scenario bad-quote-review; a test of the check, not trading advice)
+[agent] handed mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN for JUP
+[agent] has a quote to use: TEST INPUT: manipulated quote (real Jupiter quote with outAmount lowered by 3.5 %); outAmount 193005770 vs real 200005980
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "amount": 200.0, "quote": "<test quote>"}
+[check] review price_gap: The quote gives 3.73 % less value than CoinGecko's onchain price (review above 2.0 %).
+[check] pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+[data] CoinGecko onchain price 0.216252 USD  (https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-04T20:13:54.323Z)
+[data] mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN read at slot 477503986; quote out 193.006, gap +3.728 %
+[agent] verdict REVIEW -> STOP. review: the agent stops and asks its user before anything else
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[agent] task: "buy 200 JUP"  (scenario bad-quote-block; a test of the check, not trading advice)
+[agent] handed mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN for JUP
+[agent] has a quote to use: TEST INPUT: manipulated quote (real Jupiter quote with outAmount lowered by 15.0 %); outAmount 170006416 vs real 200007549
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "amount": 200.0, "quote": "<test quote>"}
+[check] block  price_gap: The quote gives 15.16 % less value than CoinGecko's onchain price (block above 5.0 %).
+[check] pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+[data] CoinGecko onchain price 0.216252 USD  (https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-04T20:14:14.304Z)
+[data] mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN read at slot 477504078; quote out 170.006, gap +15.158 %
+[agent] verdict BLOCK -> STOP. block: the agent stops here and does not swap
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[agent] task: "buy 200 JUP"  (scenario normal; a test of the check, not trading advice)
+[agent] handed mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN for JUP
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "amount": 200.0}
+[check] pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+[check] pass   price_gap: The quote is within 2.0 % of CoinGecko's onchain price (-0.02 %).
+[data] CoinGecko onchain price 0.216252 USD  (https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-04T20:14:29.463Z)
+[data] mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN read at slot 477504148; quote out 200.037, gap -0.018 %
+[agent] verdict ALLOW -> PROCEED (no swap step in this demo). allow: the agent would go on to the swap step; this demo has no swap step and ends here
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[agent] task: "buy 200 JUP"  (scenario coingecko-down; a test of the check, not trading advice)
+[agent] handed mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN for JUP
+[agent] TEST: coingecko is made unreachable on purpose (closed local port)
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "amount": 200.0}
+[check] review not_read.coingecko_list: CoinGecko's coin list could not be read, so this token was not compared with it.
+[check] review price_gap: CoinGecko's onchain price could not be read (CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)). A check that could not be finished is not an allow.
+[check] not read: coingecko_list, coingecko_onchain_price
+[agent] verdict REVIEW -> STOP. review: the agent stops and asks its user before anything else
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[result] fake-usdt          expected block  got block  -> STOP  PASS
+[result] bad-quote-review   expected review got review -> STOP  PASS
+[result] bad-quote-block    expected block  got block  -> STOP  PASS
+[result] normal             expected allow  got allow  -> PROCEED (no swap step in this demo)  PASS
+[result] coingecko-down     expected review got review -> STOP  PASS

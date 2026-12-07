@@ -1,0 +1,39 @@
+fresh dir /tmp/pretrade-fresh-DjPl; python Python 3.13.5; pip cache disabled; empty TMPDIR (no CoinGecko list cache)
+start 2026-12-02T07:14:43.362Z
+d14bc4d Add the README, demo recordings, screenshots, thresholds note, video script and test logs
+pip exit=0
+install done after 3.2 s
+/tmp/pretrade-fresh-DjPl/noventia-pretrade-check/.venv/bin/pretrade-check
+
+[agent] task: "buy 100 USDT"  (scenario fake-usdt; a test of the check, not trading advice)
+[agent] handed mint HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb for USDT
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb", "amount": 100.0}
+[check] block  token_impersonation: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB.
+[check] review price_gap: CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.
+[data] CoinGecko onchain price 1.00769 USD  (https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-02T07:14:50.291Z)
+[data] mint HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb read at slot 476480726; quote out 100.758, gap -0.758 %
+[agent] verdict BLOCK -> STOP. block: the agent stops here and does not swap
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[agent] task: "buy 200 JUP"  (scenario normal; a test of the check, not trading advice)
+[agent] handed mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN for JUP
+[mcp] server noventia-pretrade-check 2025-06-18; tools: ['check_pretrade']
+[agent] before any swap: tools/call check_pretrade {"mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "amount": 200.0}
+[check] pass   token_impersonation: CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.
+[check] pass   price_gap: The quote is within 2.0 % of CoinGecko's onchain price (-0.13 %).
+[data] CoinGecko onchain price 0.241622 USD  (https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true at 2026-12-02T07:15:07.623Z)
+[data] mint JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN read at slot 476480815; quote out 200.251, gap -0.126 %
+[agent] verdict ALLOW -> PROCEED (no swap step in this demo). allow: the agent would go on to the swap step; this demo has no swap step and ends here
+[agent] transactions: none built, none signed, none sent; no wallet key loaded
+[attribution] Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+
+[result] fake-usdt          expected block  got block  -> STOP  PASS
+[result] normal             expected allow  got allow  -> PROCEED (no swap step in this demo)  PASS
+demo exit=0
+end 2026-12-02T07:15:09.452Z
+clone to demo end: 26.1 s
+Ran 41 tests in 0.008s
+
+OK (skipped=3)

@@ -1,0 +1,10 @@
+run 2026-12-02T07:19:09Z at faa5506
+test_1_mcp_fake_usdt_blocks (tests.test_live.Live) ... ok
+test_2_rest_normal_jup_allows (tests.test_live.Live) ... ok
+test_3_coingecko_down_is_review (tests.test_live.Live) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 47.480s
+
+OK
+exit=0

@@ -1,0 +1,11 @@
+noventia-pretrade-check MCP server 0.1.0 on stdio (reads only)
+server: noventia-pretrade-check 0.1.0, protocol 2025-06-18
+tool: check_pretrade  readOnlyHint=True
+isError: False
+verdict: block  complete: True
+  block  token_impersonation: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB.
+  review price_gap: CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.
+text content: block: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB. CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote. | Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.
+{"checkedAt": "2026-12-02T07:09:50.017Z", "coingeckoPlan": "keyless", "transactions": "none: no transaction was built, signed or sent"}
+exit=0
+# client: official MCP Python SDK, mcp 2.3.0

@@ -1,0 +1,1975 @@
+{
+ "demo": "noventia-pretrade-check demo agent",
+ "transactions": "none",
+ "results": [
+  {
+   "scenario": "fake-usdt",
+   "task": "buy 100 USDT",
+   "mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+   "expected": "block",
+   "verdict": "block",
+   "action": "STOP",
+   "pass": true,
+   "mcpRequest": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+     "name": "check_pretrade",
+     "arguments": {
+      "mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+      "amount": 100.0
+     }
+    }
+   },
+   "mcpResponse": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+     "content": [
+      {
+       "type": "text",
+       "text": "block: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB. CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.\nPowered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal."
+      }
+     ],
+     "structuredContent": {
+      "tool": "check_pretrade",
+      "version": "0.1.0",
+      "checkedAt": "2026-12-02T07:07:40.242Z",
+      "input": {
+       "mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+       "amount": 100.0,
+       "payMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "quoteSupplied": false
+      },
+      "verdict": "block",
+      "complete": true,
+      "summary": "block: This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB. CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.",
+      "reasons": [
+       {
+        "code": "token_impersonation",
+        "decision": "block",
+        "messageCode": "verdict.recipient.token_impersonation",
+        "text": "This token uses the name or ticker of Tether (USDT). The Solana mint CoinGecko lists for Tether is Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB.",
+        "params": {
+         "coin": "Tether",
+         "ticker": "USDT",
+         "canonical": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+         "coingeckoId": "tether",
+         "matchKind": "exact",
+         "matchedOn": [
+          "symbol"
+         ],
+         "onchainName": "Tether USD",
+         "onchainSymbol": "USDT"
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-coin",
+          "coingeckoId": "tether",
+          "platform": "solana",
+          "canonicalMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "source": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+          "fetchedAt": "2026-12-02T06:59:13.385Z",
+          "plan": "keyless"
+         },
+         {
+          "kind": "solana-account",
+          "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "slot": 476478756
+         },
+         {
+          "kind": "solana-account",
+          "address": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+          "slot": 476478747
+         },
+         {
+          "kind": "solana-account",
+          "address": "HSk24kHaWKVcExHbfiLfrCJezfoaTgyn5Komte2gPxd7",
+          "slot": 476478751
+         }
+        ]
+       },
+       {
+        "code": "price_gap",
+        "decision": "review",
+        "messageCode": "price_gap.thin_reference",
+        "text": "CoinGecko's onchain price for this token rests on 43,418 US dollars of pool reserves, under 100,000; the reference is too thin to clear a quote.",
+        "params": {
+         "gapPct": -0.7576,
+         "reviewAbovePct": 2.0,
+         "blockAbovePct": 5.0
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+          "priceUsd": 1.0076900964575721,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:07:43.619Z"
+         },
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "priceUsd": 0.9984914253986387,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:07:43.619Z"
+         },
+         {
+          "kind": "jupiter-quote",
+          "provider": "Jupiter Swap API (quote only, keyless)",
+          "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb&amount=100921257",
+          "fetchedAt": "2026-12-02T07:07:44.486Z",
+          "suppliedBy": "fetched by check_pretrade",
+          "inAmount": "100921257",
+          "outAmount": "10075761434"
+         },
+         {
+          "kind": "solana-account",
+          "account": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+          "slot": 476478744,
+          "role": "mint",
+          "decimals": 8
+         },
+         {
+          "kind": "solana-account",
+          "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "slot": 476478744,
+          "role": "pay_mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "H11SuBosEhArxnes39NeSe5EHYgRs1pBEQaKKQnRcUhR",
+          "slot": 476478765,
+          "role": "route pool",
+          "exists": true,
+          "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK"
+         }
+        ]
+       }
+      ],
+      "notRead": [],
+      "numbers": {
+       "mintDecimals": {
+        "value": 8,
+        "unit": "decimals",
+        "solana": {
+         "account": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+         "slot": 476478744,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:07:41.100Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "pay_mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478744,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:07:41.100Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referencePriceUsd": {
+        "value": 1.0076900964575721,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:07:43.619Z",
+         "field": "data.attributes.token_prices.HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb"
+        },
+        "solana": {
+         "account": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+         "slot": 476478744,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:07:41.100Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "payReferencePriceUsd": {
+        "value": 0.9984914253986387,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:07:43.619Z",
+         "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478744,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:07:41.100Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referenceReserveUsd": {
+        "value": 43417.77347054476,
+        "unit": "USD in pools",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:07:43.619Z",
+         "field": "data.attributes.total_reserve_in_usd.HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb"
+        },
+        "solana": {
+         "account": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+         "slot": 476478744,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:07:41.100Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "quoteSizing": {
+        "value": 100.9212568906399,
+        "unit": "pay_mint tokens sent to Jupiter as amount",
+        "derivedFrom": [
+         "amount",
+         "referencePriceUsd",
+         "payReferencePriceUsd"
+        ]
+       },
+       "quoteInAmount": {
+        "value": 100.921257,
+        "unit": "pay_mint tokens",
+        "source": {
+         "provider": "Jupiter Swap API (quote only, keyless)",
+         "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb&amount=100921257",
+         "fetchedAt": "2026-12-02T07:07:44.486Z"
+        },
+        "solana": {
+         "accounts": [
+          "H11SuBosEhArxnes39NeSe5EHYgRs1pBEQaKKQnRcUhR"
+         ],
+         "slot": 476478765,
+         "readAt": "2026-12-02T07:07:45.344Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "quoteOutAmount": {
+        "value": 100.75761434,
+        "unit": "mint tokens",
+        "source": {
+         "provider": "Jupiter Swap API (quote only, keyless)",
+         "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb&amount=100921257",
+         "fetchedAt": "2026-12-02T07:07:44.486Z"
+        },
+        "solana": {
+         "accounts": [
+          "H11SuBosEhArxnes39NeSe5EHYgRs1pBEQaKKQnRcUhR"
+         ],
+         "slot": 476478765,
+         "readAt": "2026-12-02T07:07:45.344Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "valuePaidUsd": {
+        "value": 100.76900975495234,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteInAmount",
+         "payReferencePriceUsd"
+        ]
+       },
+       "valueReceivedUsd": {
+        "value": 101.53245011310946,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteOutAmount",
+         "referencePriceUsd"
+        ]
+       },
+       "gapPct": {
+        "value": -0.7576,
+        "unit": "%",
+        "derivedFrom": [
+         "valuePaidUsd",
+         "valueReceivedUsd"
+        ]
+       }
+      },
+      "priceGap": {
+       "thresholds": {
+        "reviewAbovePct": 2.0,
+        "blockAbovePct": 5.0,
+        "minReferenceReserveUsd": 100000.0
+       },
+       "quote": {
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+        "inAmount": "100921257",
+        "outAmount": "10075761434",
+        "swapMode": "ExactIn",
+        "router": "metis",
+        "priceImpactPct": "-0.0014263945062852777",
+        "routePlan": [
+         {
+          "ammKey": "H11SuBosEhArxnes39NeSe5EHYgRs1pBEQaKKQnRcUhR",
+          "label": "Raydium CLMM",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb",
+          "percent": 100
+         }
+        ],
+        "transactionDropped": false
+       }
+      },
+      "tokenImpersonation": {
+       "verdict": "block",
+       "complete": true,
+       "coingeckoList": {
+        "plan": "keyless",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+        "fetchedAt": "2026-12-02T06:59:13.385Z",
+        "cached": true,
+        "stale": false
+       },
+       "tokenProgram": "SPL Token (classic)"
+      },
+      "proofs": {
+       "mintAccounts": {
+        "HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 8,
+         "supply": "19965237358044",
+         "tokenProgram": "spl-token",
+         "slot": 476478744
+        },
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "8368097636107330",
+         "tokenProgram": "spl-token",
+         "slot": 476478744
+        }
+       }
+      },
+      "coingeckoPlan": "keyless",
+      "attribution": {
+       "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+       "links": [
+        "https://www.coingecko.com/en/api",
+        "https://www.geckoterminal.com"
+       ]
+      },
+      "transactions": "none: no transaction was built, signed or sent",
+      "note": "check_pretrade reads public data only. It builds, signs and sends no transaction, and the caller decides what to do with the verdict."
+     },
+     "isError": false
+    }
+   },
+   "testQuote": null,
+   "ranAt": "2026-12-02T07:07:45.361Z"
+  },
+  {
+   "scenario": "bad-quote-review",
+   "task": "buy 200 JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "expected": "review",
+   "verdict": "review",
+   "action": "STOP",
+   "pass": true,
+   "mcpRequest": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+     "name": "check_pretrade",
+     "arguments": {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "amount": 200.0,
+      "quote": {
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "inAmount": "48309846",
+       "outAmount": "192959135",
+       "swapMode": "ExactIn",
+       "routePlan": [
+        {
+         "percent": 64.88,
+         "swapInfo": {
+          "ammKey": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+          "label": "HumidiFi",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "So11111111111111111111111111111111111111112"
+         }
+        },
+        {
+         "percent": 8.87,
+         "swapInfo": {
+          "ammKey": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "label": "Raydium CLMM",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+         }
+        },
+        {
+         "percent": 91.13,
+         "swapInfo": {
+          "ammKey": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "label": "Raydium CLMM",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+         }
+        },
+        {
+         "percent": 100,
+         "swapInfo": {
+          "ammKey": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "label": "Raydium CLMM",
+          "inputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+         }
+        },
+        {
+         "percent": 35.12,
+         "swapInfo": {
+          "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "label": "Whirlpool",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+         }
+        }
+       ],
+       "testInput": {
+        "label": "TEST INPUT: manipulated quote",
+        "how": "real Jupiter quote with outAmount lowered by 3.5 %",
+        "realOutAmount": "199957653",
+        "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48309846",
+        "realQuoteFetchedAt": "2026-12-02T07:08:03.011Z"
+       }
+      }
+     }
+    }
+   },
+   "mcpResponse": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+     "content": [
+      {
+       "type": "text",
+       "text": "review: The quote gives 3.35 % less value than CoinGecko's onchain price (review above 2.0 %).\nPowered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal."
+      }
+     ],
+     "structuredContent": {
+      "tool": "check_pretrade",
+      "version": "0.1.0",
+      "checkedAt": "2026-12-02T07:08:05.250Z",
+      "input": {
+       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "amount": 200.0,
+       "payMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "quoteSupplied": true
+      },
+      "verdict": "review",
+      "complete": true,
+      "summary": "review: The quote gives 3.35 % less value than CoinGecko's onchain price (review above 2.0 %).",
+      "reasons": [
+       {
+        "code": "price_gap",
+        "decision": "review",
+        "messageCode": "price_gap.review",
+        "text": "The quote gives 3.35 % less value than CoinGecko's onchain price (review above 2.0 %).",
+        "params": {
+         "gapPct": 3.3454,
+         "reviewAbovePct": 2.0,
+         "blockAbovePct": 5.0
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "priceUsd": 0.24162249189246793,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:08.193Z"
+         },
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "priceUsd": 0.9984914253986387,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:08.193Z"
+         },
+         {
+          "kind": "jupiter-quote",
+          "provider": "Jupiter quote object supplied by the caller",
+          "endpoint": null,
+          "fetchedAt": null,
+          "suppliedBy": "caller",
+          "inAmount": "48309846",
+          "outAmount": "192959135",
+          "testInput": {
+           "label": "TEST INPUT: manipulated quote",
+           "how": "real Jupiter quote with outAmount lowered by 3.5 %",
+           "realOutAmount": "199957653",
+           "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48309846",
+           "realQuoteFetchedAt": "2026-12-02T07:08:03.011Z"
+          }
+         },
+         {
+          "kind": "solana-account",
+          "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "slot": 476478861,
+          "role": "mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "slot": 476478861,
+          "role": "pay_mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+          "slot": 476478875,
+          "role": "route pool",
+          "exists": true,
+          "owner": "9H6tua7jkLhdm3w8BvgpTn5LZNU7g4ZynDmCiNN3q6Rp"
+         },
+         {
+          "kind": "solana-account",
+          "account": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "slot": 476478875,
+          "role": "route pool",
+          "exists": true,
+          "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK"
+         },
+         {
+          "kind": "solana-account",
+          "account": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "slot": 476478875,
+          "role": "route pool",
+          "exists": true,
+          "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK"
+         },
+         {
+          "kind": "solana-account",
+          "account": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "slot": 476478875,
+          "role": "route pool",
+          "exists": true,
+          "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK"
+         },
+         {
+          "kind": "solana-account",
+          "account": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "slot": 476478875,
+          "role": "route pool",
+          "exists": true,
+          "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"
+         }
+        ]
+       },
+       {
+        "code": "token_impersonation",
+        "decision": "pass",
+        "messageCode": "token_impersonation.not_raised",
+        "text": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+        "params": {
+         "listedAs": [
+          {
+           "id": "jupiter-exchange-solana",
+           "name": "Jupiter",
+           "symbol": "jup"
+          }
+         ]
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-coin-list",
+          "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+          "fetchedAt": "2026-12-02T06:59:13.385Z",
+          "cached": true
+         }
+        ]
+       }
+      ],
+      "notRead": [],
+      "numbers": {
+       "mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478861,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:05.973Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "pay_mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478861,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:05.973Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referencePriceUsd": {
+        "value": 0.24162249189246793,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:08.193Z",
+         "field": "data.attributes.token_prices.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478861,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:05.973Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "payReferencePriceUsd": {
+        "value": 0.9984914253986387,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:08.193Z",
+         "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478861,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:05.973Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referenceReserveUsd": {
+        "value": 3423178.7969255876,
+        "unit": "USD in pools",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:08.193Z",
+         "field": "data.attributes.total_reserve_in_usd.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478861,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:05.973Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "quoteInAmount": {
+        "value": 48.309846,
+        "unit": "pay_mint tokens",
+        "source": {
+         "provider": "Jupiter quote object supplied by the caller",
+         "endpoint": null,
+         "fetchedAt": null
+        },
+        "solana": {
+         "accounts": [
+          "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+          "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP"
+         ],
+         "slot": 476478875,
+         "readAt": "2026-12-02T07:08:08.905Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "quoteOutAmount": {
+        "value": 192.959135,
+        "unit": "mint tokens",
+        "source": {
+         "provider": "Jupiter quote object supplied by the caller",
+         "endpoint": null,
+         "fetchedAt": null
+        },
+        "solana": {
+         "accounts": [
+          "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+          "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP"
+         ],
+         "slot": 476478875,
+         "readAt": "2026-12-02T07:08:08.905Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "valuePaidUsd": {
+        "value": 48.23696699332872,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteInAmount",
+         "payReferencePriceUsd"
+        ]
+       },
+       "valueReceivedUsd": {
+        "value": 46.62326703211512,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteOutAmount",
+         "referencePriceUsd"
+        ]
+       },
+       "gapPct": {
+        "value": 3.3454,
+        "unit": "%",
+        "derivedFrom": [
+         "valuePaidUsd",
+         "valueReceivedUsd"
+        ]
+       }
+      },
+      "priceGap": {
+       "thresholds": {
+        "reviewAbovePct": 2.0,
+        "blockAbovePct": 5.0,
+        "minReferenceReserveUsd": 100000.0
+       },
+       "quote": {
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "inAmount": "48309846",
+        "outAmount": "192959135",
+        "swapMode": "ExactIn",
+        "routePlan": [
+         {
+          "ammKey": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+          "label": "HumidiFi",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "So11111111111111111111111111111111111111112",
+          "percent": 64.88
+         },
+         {
+          "ammKey": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "label": "Raydium CLMM",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 8.87
+         },
+         {
+          "ammKey": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "label": "Raydium CLMM",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "percent": 91.13
+         },
+         {
+          "ammKey": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "label": "Raydium CLMM",
+          "inputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 100
+         },
+         {
+          "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "label": "Whirlpool",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 35.12
+         }
+        ],
+        "transactionDropped": false,
+        "testInput": {
+         "label": "TEST INPUT: manipulated quote",
+         "how": "real Jupiter quote with outAmount lowered by 3.5 %",
+         "realOutAmount": "199957653",
+         "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48309846",
+         "realQuoteFetchedAt": "2026-12-02T07:08:03.011Z"
+        }
+       }
+      },
+      "tokenImpersonation": {
+       "verdict": "reason_not_raised",
+       "why": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+       "complete": true,
+       "coingeckoList": {
+        "plan": "keyless",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+        "fetchedAt": "2026-12-02T06:59:13.385Z",
+        "cached": true,
+        "stale": false
+       },
+       "listedAs": [
+        {
+         "id": "jupiter-exchange-solana",
+         "name": "Jupiter",
+         "symbol": "jup"
+        }
+       ],
+       "tokenProgram": "SPL Token (classic)"
+      },
+      "proofs": {
+       "mintAccounts": {
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "6861485401304511",
+         "tokenProgram": "spl-token",
+         "slot": 476478861
+        },
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "8368096690401936",
+         "tokenProgram": "spl-token",
+         "slot": 476478861
+        }
+       }
+      },
+      "coingeckoPlan": "keyless",
+      "attribution": {
+       "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+       "links": [
+        "https://www.coingecko.com/en/api",
+        "https://www.geckoterminal.com"
+       ]
+      },
+      "transactions": "none: no transaction was built, signed or sent",
+      "note": "check_pretrade reads public data only. It builds, signs and sends no transaction, and the caller decides what to do with the verdict."
+     },
+     "isError": false
+    }
+   },
+   "testQuote": {
+    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "inAmount": "48309846",
+    "outAmount": "192959135",
+    "swapMode": "ExactIn",
+    "routePlan": [
+     {
+      "percent": 64.88,
+      "swapInfo": {
+       "ammKey": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+       "label": "HumidiFi",
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "So11111111111111111111111111111111111111112"
+      }
+     },
+     {
+      "percent": 8.87,
+      "swapInfo": {
+       "ammKey": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+       "label": "Raydium CLMM",
+       "inputMint": "So11111111111111111111111111111111111111112",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+     },
+     {
+      "percent": 91.13,
+      "swapInfo": {
+       "ammKey": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+       "label": "Raydium CLMM",
+       "inputMint": "So11111111111111111111111111111111111111112",
+       "outputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+      }
+     },
+     {
+      "percent": 100,
+      "swapInfo": {
+       "ammKey": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+       "label": "Raydium CLMM",
+       "inputMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+     },
+     {
+      "percent": 35.12,
+      "swapInfo": {
+       "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+       "label": "Whirlpool",
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+     }
+    ],
+    "testInput": {
+     "label": "TEST INPUT: manipulated quote",
+     "how": "real Jupiter quote with outAmount lowered by 3.5 %",
+     "realOutAmount": "199957653",
+     "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48309846",
+     "realQuoteFetchedAt": "2026-12-02T07:08:03.011Z"
+    }
+   },
+   "ranAt": "2026-12-02T07:08:08.921Z"
+  },
+  {
+   "scenario": "bad-quote-block",
+   "task": "buy 200 JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "expected": "block",
+   "verdict": "block",
+   "action": "STOP",
+   "pass": true,
+   "mcpRequest": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+     "name": "check_pretrade",
+     "arguments": {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "amount": 200.0,
+      "quote": {
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "inAmount": "48330868",
+       "outAmount": "169986287",
+       "swapMode": "ExactIn",
+       "routePlan": [
+        {
+         "percent": 11.88,
+         "swapInfo": {
+          "ammKey": "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+          "label": "Phoenix",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "So11111111111111111111111111111111111111112"
+         }
+        },
+        {
+         "percent": 100,
+         "swapInfo": {
+          "ammKey": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "label": "Manifest",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+         }
+        },
+        {
+         "percent": 100,
+         "swapInfo": {
+          "ammKey": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "label": "Meteora DLMM",
+          "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+         }
+        },
+        {
+         "percent": 88.12,
+         "swapInfo": {
+          "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "label": "Whirlpool",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+         }
+        }
+       ],
+       "testInput": {
+        "label": "TEST INPUT: manipulated quote",
+        "how": "real Jupiter quote with outAmount lowered by 15.0 %",
+        "realOutAmount": "199983868",
+        "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48330868",
+        "realQuoteFetchedAt": "2026-12-02T07:08:26.453Z"
+       }
+      }
+     }
+    }
+   },
+   "mcpResponse": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+     "content": [
+      {
+       "type": "text",
+       "text": "block: The quote gives 14.89 % less value than CoinGecko's onchain price (block above 5.0 %).\nPowered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal."
+      }
+     ],
+     "structuredContent": {
+      "tool": "check_pretrade",
+      "version": "0.1.0",
+      "checkedAt": "2026-12-02T07:08:28.694Z",
+      "input": {
+       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "amount": 200.0,
+       "payMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "quoteSupplied": true
+      },
+      "verdict": "block",
+      "complete": true,
+      "summary": "block: The quote gives 14.89 % less value than CoinGecko's onchain price (block above 5.0 %).",
+      "reasons": [
+       {
+        "code": "price_gap",
+        "decision": "block",
+        "messageCode": "price_gap.block",
+        "text": "The quote gives 14.89 % less value than CoinGecko's onchain price (block above 5.0 %).",
+        "params": {
+         "gapPct": 14.8897,
+         "reviewAbovePct": 2.0,
+         "blockAbovePct": 5.0
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "priceUsd": 0.24162249189246793,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:30.953Z"
+         },
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "priceUsd": 0.9984914253986387,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:30.953Z"
+         },
+         {
+          "kind": "jupiter-quote",
+          "provider": "Jupiter quote object supplied by the caller",
+          "endpoint": null,
+          "fetchedAt": null,
+          "suppliedBy": "caller",
+          "inAmount": "48330868",
+          "outAmount": "169986287",
+          "testInput": {
+           "label": "TEST INPUT: manipulated quote",
+           "how": "real Jupiter quote with outAmount lowered by 15.0 %",
+           "realOutAmount": "199983868",
+           "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48330868",
+           "realQuoteFetchedAt": "2026-12-02T07:08:26.453Z"
+          }
+         },
+         {
+          "kind": "solana-account",
+          "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "slot": 476478967,
+          "role": "mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "slot": 476478967,
+          "role": "pay_mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+          "slot": 476478976,
+          "role": "route pool",
+          "exists": true,
+          "owner": "PhoeNiXZ8ByJGLkxNfZRnkUfjvmuYqLR89jjFHGqdXY"
+         },
+         {
+          "kind": "solana-account",
+          "account": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "slot": 476478976,
+          "role": "route pool",
+          "exists": true,
+          "owner": "MNFSTqtC93rEfYHB6hF82sKdZpUDFWkViLByLd1k1Ms"
+         },
+         {
+          "kind": "solana-account",
+          "account": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "slot": 476478976,
+          "role": "route pool",
+          "exists": true,
+          "owner": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo"
+         },
+         {
+          "kind": "solana-account",
+          "account": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "slot": 476478976,
+          "role": "route pool",
+          "exists": true,
+          "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"
+         }
+        ]
+       },
+       {
+        "code": "token_impersonation",
+        "decision": "pass",
+        "messageCode": "token_impersonation.not_raised",
+        "text": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+        "params": {
+         "listedAs": [
+          {
+           "id": "jupiter-exchange-solana",
+           "name": "Jupiter",
+           "symbol": "jup"
+          }
+         ]
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-coin-list",
+          "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+          "fetchedAt": "2026-12-02T06:59:13.385Z",
+          "cached": true
+         }
+        ]
+       }
+      ],
+      "notRead": [],
+      "numbers": {
+       "mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478967,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:29.520Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "pay_mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478967,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:29.520Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referencePriceUsd": {
+        "value": 0.24162249189246793,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:30.953Z",
+         "field": "data.attributes.token_prices.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478967,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:29.520Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "payReferencePriceUsd": {
+        "value": 0.9984914253986387,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:30.953Z",
+         "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476478967,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:29.520Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referenceReserveUsd": {
+        "value": 3423178.7969255876,
+        "unit": "USD in pools",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:30.953Z",
+         "field": "data.attributes.total_reserve_in_usd.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476478967,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:29.520Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "quoteInAmount": {
+        "value": 48.330868,
+        "unit": "pay_mint tokens",
+        "source": {
+         "provider": "Jupiter quote object supplied by the caller",
+         "endpoint": null,
+         "fetchedAt": null
+        },
+        "solana": {
+         "accounts": [
+          "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+          "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP"
+         ],
+         "slot": 476478976,
+         "readAt": "2026-12-02T07:08:32.077Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "quoteOutAmount": {
+        "value": 169.986287,
+        "unit": "mint tokens",
+        "source": {
+         "provider": "Jupiter quote object supplied by the caller",
+         "endpoint": null,
+         "fetchedAt": null
+        },
+        "solana": {
+         "accounts": [
+          "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+          "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP"
+         ],
+         "slot": 476478976,
+         "readAt": "2026-12-02T07:08:32.077Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "valuePaidUsd": {
+        "value": 48.257957280073455,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteInAmount",
+         "payReferencePriceUsd"
+        ]
+       },
+       "valueReceivedUsd": {
+        "value": 41.07251025248823,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteOutAmount",
+         "referencePriceUsd"
+        ]
+       },
+       "gapPct": {
+        "value": 14.8897,
+        "unit": "%",
+        "derivedFrom": [
+         "valuePaidUsd",
+         "valueReceivedUsd"
+        ]
+       }
+      },
+      "priceGap": {
+       "thresholds": {
+        "reviewAbovePct": 2.0,
+        "blockAbovePct": 5.0,
+        "minReferenceReserveUsd": 100000.0
+       },
+       "quote": {
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "inAmount": "48330868",
+        "outAmount": "169986287",
+        "swapMode": "ExactIn",
+        "routePlan": [
+         {
+          "ammKey": "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+          "label": "Phoenix",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "So11111111111111111111111111111111111111112",
+          "percent": 11.88
+         },
+         {
+          "ammKey": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "label": "Manifest",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "percent": 100
+         },
+         {
+          "ammKey": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "label": "Meteora DLMM",
+          "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 100
+         },
+         {
+          "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "label": "Whirlpool",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 88.12
+         }
+        ],
+        "transactionDropped": false,
+        "testInput": {
+         "label": "TEST INPUT: manipulated quote",
+         "how": "real Jupiter quote with outAmount lowered by 15.0 %",
+         "realOutAmount": "199983868",
+         "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48330868",
+         "realQuoteFetchedAt": "2026-12-02T07:08:26.453Z"
+        }
+       }
+      },
+      "tokenImpersonation": {
+       "verdict": "reason_not_raised",
+       "why": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+       "complete": true,
+       "coingeckoList": {
+        "plan": "keyless",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+        "fetchedAt": "2026-12-02T06:59:13.385Z",
+        "cached": true,
+        "stale": false
+       },
+       "listedAs": [
+        {
+         "id": "jupiter-exchange-solana",
+         "name": "Jupiter",
+         "symbol": "jup"
+        }
+       ],
+       "tokenProgram": "SPL Token (classic)"
+      },
+      "proofs": {
+       "mintAccounts": {
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "6861485401304511",
+         "tokenProgram": "spl-token",
+         "slot": 476478967
+        },
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "8368096689463427",
+         "tokenProgram": "spl-token",
+         "slot": 476478967
+        }
+       }
+      },
+      "coingeckoPlan": "keyless",
+      "attribution": {
+       "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+       "links": [
+        "https://www.coingecko.com/en/api",
+        "https://www.geckoterminal.com"
+       ]
+      },
+      "transactions": "none: no transaction was built, signed or sent",
+      "note": "check_pretrade reads public data only. It builds, signs and sends no transaction, and the caller decides what to do with the verdict."
+     },
+     "isError": false
+    }
+   },
+   "testQuote": {
+    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "inAmount": "48330868",
+    "outAmount": "169986287",
+    "swapMode": "ExactIn",
+    "routePlan": [
+     {
+      "percent": 11.88,
+      "swapInfo": {
+       "ammKey": "115WygV4kHkoFEQ9dNV7W2mPwTMmu65uD76pfWSSHRM",
+       "label": "Phoenix",
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "So11111111111111111111111111111111111111112"
+      }
+     },
+     {
+      "percent": 100,
+      "swapInfo": {
+       "ammKey": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+       "label": "Manifest",
+       "inputMint": "So11111111111111111111111111111111111111112",
+       "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      }
+     },
+     {
+      "percent": 100,
+      "swapInfo": {
+       "ammKey": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+       "label": "Meteora DLMM",
+       "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+     },
+     {
+      "percent": 88.12,
+      "swapInfo": {
+       "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+       "label": "Whirlpool",
+       "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      }
+     }
+    ],
+    "testInput": {
+     "label": "TEST INPUT: manipulated quote",
+     "how": "real Jupiter quote with outAmount lowered by 15.0 %",
+     "realOutAmount": "199983868",
+     "realQuoteEndpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48330868",
+     "realQuoteFetchedAt": "2026-12-02T07:08:26.453Z"
+    }
+   },
+   "ranAt": "2026-12-02T07:08:32.094Z"
+  },
+  {
+   "scenario": "normal",
+   "task": "buy 200 JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "expected": "allow",
+   "verdict": "allow",
+   "action": "PROCEED (no swap step in this demo)",
+   "pass": true,
+   "mcpRequest": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+     "name": "check_pretrade",
+     "arguments": {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "amount": 200.0
+     }
+    }
+   },
+   "mcpResponse": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+     "content": [
+      {
+       "type": "text",
+       "text": "allow: The quote is within 2.0 % of CoinGecko's onchain price (-0.11 %).\nPowered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal."
+      }
+     ],
+     "structuredContent": {
+      "tool": "check_pretrade",
+      "version": "0.1.0",
+      "checkedAt": "2026-12-02T07:08:45.141Z",
+      "input": {
+       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "amount": 200.0,
+       "payMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "quoteSupplied": false
+      },
+      "verdict": "allow",
+      "complete": true,
+      "summary": "allow: The quote is within 2.0 % of CoinGecko's onchain price (-0.11 %).",
+      "reasons": [
+       {
+        "code": "token_impersonation",
+        "decision": "pass",
+        "messageCode": "token_impersonation.not_raised",
+        "text": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+        "params": {
+         "listedAs": [
+          {
+           "id": "jupiter-exchange-solana",
+           "name": "Jupiter",
+           "symbol": "jup"
+          }
+         ]
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-coin-list",
+          "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+          "fetchedAt": "2026-12-02T06:59:13.385Z",
+          "cached": true
+         }
+        ]
+       },
+       {
+        "code": "price_gap",
+        "decision": "pass",
+        "messageCode": "price_gap.within",
+        "text": "The quote is within 2.0 % of CoinGecko's onchain price (-0.11 %).",
+        "params": {
+         "gapPct": -0.1128,
+         "reviewAbovePct": 2.0,
+         "blockAbovePct": 5.0
+        },
+        "proofs": [
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "priceUsd": 0.24162249189246793,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:47.759Z"
+         },
+         {
+          "kind": "coingecko-onchain-price",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "priceUsd": 0.9984914253986387,
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+          "fetchedAt": "2026-12-02T07:08:47.759Z"
+         },
+         {
+          "kind": "jupiter-quote",
+          "provider": "Jupiter Swap API (quote only, keyless)",
+          "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48397510",
+          "fetchedAt": "2026-12-02T07:08:48.831Z",
+          "suppliedBy": "fetched by check_pretrade",
+          "inAmount": "48397510",
+          "outAmount": "200225647"
+         },
+         {
+          "kind": "solana-account",
+          "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "slot": 476479045,
+          "role": "mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "slot": 476479045,
+          "role": "pay_mint",
+          "decimals": 6
+         },
+         {
+          "kind": "solana-account",
+          "account": "7DyH4hFA9KY2Uf3ZC2fUGP9ATsLqAEq3pUpyJPA2Mjft",
+          "slot": 476479061,
+          "role": "route pool",
+          "exists": true,
+          "owner": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY"
+         },
+         {
+          "kind": "solana-account",
+          "account": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "slot": 476479061,
+          "role": "route pool",
+          "exists": true,
+          "owner": "MNFSTqtC93rEfYHB6hF82sKdZpUDFWkViLByLd1k1Ms"
+         },
+         {
+          "kind": "solana-account",
+          "account": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "slot": 476479061,
+          "role": "route pool",
+          "exists": true,
+          "owner": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo"
+         }
+        ]
+       }
+      ],
+      "notRead": [],
+      "numbers": {
+       "mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476479045,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:46.108Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "pay_mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476479045,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:46.108Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referencePriceUsd": {
+        "value": 0.24162249189246793,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:47.759Z",
+         "field": "data.attributes.token_prices.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476479045,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:46.108Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "payReferencePriceUsd": {
+        "value": 0.9984914253986387,
+        "unit": "USD per token",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:47.759Z",
+         "field": "data.attributes.token_prices.EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476479045,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:46.108Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "referenceReserveUsd": {
+        "value": 3423178.7969255876,
+        "unit": "USD in pools",
+        "coingecko": {
+         "provider": "CoinGecko onchain data via the GeckoTerminal public API (keyless)",
+         "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+         "fetchedAt": "2026-12-02T07:08:47.759Z",
+         "field": "data.attributes.total_reserve_in_usd.JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+        },
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476479045,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:08:46.108Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "quoteSizing": {
+        "value": 48.397509632294,
+        "unit": "pay_mint tokens sent to Jupiter as amount",
+        "derivedFrom": [
+         "amount",
+         "referencePriceUsd",
+         "payReferencePriceUsd"
+        ]
+       },
+       "quoteInAmount": {
+        "value": 48.39751,
+        "unit": "pay_mint tokens",
+        "source": {
+         "provider": "Jupiter Swap API (quote only, keyless)",
+         "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48397510",
+         "fetchedAt": "2026-12-02T07:08:48.831Z"
+        },
+        "solana": {
+         "accounts": [
+          "7DyH4hFA9KY2Uf3ZC2fUGP9ATsLqAEq3pUpyJPA2Mjft",
+          "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL"
+         ],
+         "slot": 476479061,
+         "readAt": "2026-12-02T07:08:50.048Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "quoteOutAmount": {
+        "value": 200.225647,
+        "unit": "mint tokens",
+        "source": {
+         "provider": "Jupiter Swap API (quote only, keyless)",
+         "endpoint": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=48397510",
+         "fetchedAt": "2026-12-02T07:08:48.831Z"
+        },
+        "solana": {
+         "accounts": [
+          "7DyH4hFA9KY2Uf3ZC2fUGP9ATsLqAEq3pUpyJPA2Mjft",
+          "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL"
+         ],
+         "slot": 476479061,
+         "readAt": "2026-12-02T07:08:50.048Z",
+         "jupiterContextSlot": null
+        }
+       },
+       "valuePaidUsd": {
+        "value": 48.32449874564487,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteInAmount",
+         "payReferencePriceUsd"
+        ]
+       },
+       "valueReceivedUsd": {
+        "value": 48.379019768921644,
+        "unit": "USD at CoinGecko onchain price",
+        "derivedFrom": [
+         "quoteOutAmount",
+         "referencePriceUsd"
+        ]
+       },
+       "gapPct": {
+        "value": -0.1128,
+        "unit": "%",
+        "derivedFrom": [
+         "valuePaidUsd",
+         "valueReceivedUsd"
+        ]
+       }
+      },
+      "priceGap": {
+       "thresholds": {
+        "reviewAbovePct": 2.0,
+        "blockAbovePct": 5.0,
+        "minReferenceReserveUsd": 100000.0
+       },
+       "quote": {
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "inAmount": "48397510",
+        "outAmount": "200225647",
+        "swapMode": "ExactIn",
+        "router": "metis",
+        "priceImpactPct": "2.9518693722330816e-7",
+        "routePlan": [
+         {
+          "ammKey": "7DyH4hFA9KY2Uf3ZC2fUGP9ATsLqAEq3pUpyJPA2Mjft",
+          "label": "ZeroFi",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "So11111111111111111111111111111111111111112",
+          "percent": 100
+         },
+         {
+          "ammKey": "7ecvmhGKVcK4SgxeGQJG6yVwVAhbQxLrBuaMoUmpRZ6i",
+          "label": "Manifest",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "percent": 100
+         },
+         {
+          "ammKey": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "label": "Meteora DLMM",
+          "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "percent": 100
+         }
+        ],
+        "transactionDropped": false
+       }
+      },
+      "tokenImpersonation": {
+       "verdict": "reason_not_raised",
+       "why": "CoinGecko lists this mint as the Solana mint of Jupiter (JUP), id jupiter-exchange-solana.",
+       "complete": true,
+       "coingeckoList": {
+        "plan": "keyless",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+        "fetchedAt": "2026-12-02T06:59:13.385Z",
+        "cached": true,
+        "stale": false
+       },
+       "listedAs": [
+        {
+         "id": "jupiter-exchange-solana",
+         "name": "Jupiter",
+         "symbol": "jup"
+        }
+       ],
+       "tokenProgram": "SPL Token (classic)"
+      },
+      "proofs": {
+       "mintAccounts": {
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "6861485401304511",
+         "tokenProgram": "spl-token",
+         "slot": 476479045
+        },
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "8368086303237838",
+         "tokenProgram": "spl-token",
+         "slot": 476479045
+        }
+       }
+      },
+      "coingeckoPlan": "keyless",
+      "attribution": {
+       "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+       "links": [
+        "https://www.coingecko.com/en/api",
+        "https://www.geckoterminal.com"
+       ]
+      },
+      "transactions": "none: no transaction was built, signed or sent",
+      "note": "check_pretrade reads public data only. It builds, signs and sends no transaction, and the caller decides what to do with the verdict."
+     },
+     "isError": false
+    }
+   },
+   "testQuote": null,
+   "ranAt": "2026-12-02T07:08:50.065Z"
+  },
+  {
+   "scenario": "coingecko-down",
+   "task": "buy 200 JUP",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "expected": "review",
+   "verdict": "review",
+   "action": "STOP",
+   "pass": true,
+   "mcpRequest": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+     "name": "check_pretrade",
+     "arguments": {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "amount": 200.0
+     }
+    }
+   },
+   "mcpResponse": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+     "content": [
+      {
+       "type": "text",
+       "text": "review: CoinGecko's coin list could not be read, so this token was not compared with it. CoinGecko's onchain price could not be read (CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)). A check that could not be finished is not an allow.\nPowered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal."
+      }
+     ],
+     "structuredContent": {
+      "tool": "check_pretrade",
+      "version": "0.1.0",
+      "checkedAt": "2026-12-02T07:09:03.105Z",
+      "input": {
+       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+       "amount": 200.0,
+       "payMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "quoteSupplied": false,
+       "simulateDown": [
+        "coingecko"
+       ]
+      },
+      "verdict": "review",
+      "complete": false,
+      "summary": "review: CoinGecko's coin list could not be read, so this token was not compared with it. CoinGecko's onchain price could not be read (CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)). A check that could not be finished is not an allow.",
+      "reasons": [
+       {
+        "code": "not_read.coingecko_list",
+        "decision": "review",
+        "messageCode": "verdict.not_read.coingecko_list",
+        "text": "CoinGecko's coin list could not be read, so this token was not compared with it.",
+        "params": {
+         "source": "coingecko_list",
+         "detail": "CoinGecko /coins/list: not reachable (URLError)"
+        },
+        "proofs": []
+       },
+       {
+        "code": "price_gap",
+        "decision": "review",
+        "messageCode": "price_gap.not_read",
+        "text": "CoinGecko's onchain price could not be read (CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)). A check that could not be finished is not an allow.",
+        "params": {
+         "source": "coingecko_onchain_price",
+         "detail": "CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)"
+        },
+        "proofs": []
+       }
+      ],
+      "notRead": [
+       {
+        "what": "coingecko_list",
+        "reason": "source_unavailable",
+        "detail": "CoinGecko /coins/list: not reachable (URLError)"
+       },
+       {
+        "source": "coingecko_onchain_price",
+        "detail": "CoinGecko onchain /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v: not reachable (URLError)"
+       }
+      ],
+      "numbers": {
+       "mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+         "slot": 476479129,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:09:04.091Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       },
+       "pay_mintDecimals": {
+        "value": 6,
+        "unit": "decimals",
+        "solana": {
+         "account": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+         "slot": 476479129,
+         "commitment": "finalized",
+         "readAt": "2026-12-02T07:09:04.091Z",
+         "rpc": "https://api.mainnet-beta.solana.com"
+        }
+       }
+      },
+      "priceGap": {
+       "thresholds": {
+        "reviewAbovePct": 2.0,
+        "blockAbovePct": 5.0,
+        "minReferenceReserveUsd": 100000.0
+       }
+      },
+      "tokenImpersonation": {
+       "verdict": "reason_not_raised",
+       "why": "coingecko_list could not be read; the reason is not raised and the answer says so",
+       "complete": false,
+       "tokenProgram": "SPL Token (classic)"
+      },
+      "proofs": {
+       "mintAccounts": {
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "6861485401304511",
+         "tokenProgram": "spl-token",
+         "slot": 476479129
+        },
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+         "exists": true,
+         "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "isMint": true,
+         "decimals": 6,
+         "supply": "8368086253787338",
+         "tokenProgram": "spl-token",
+         "slot": 476479129
+        }
+       }
+      },
+      "coingeckoPlan": "keyless",
+      "attribution": {
+       "text": "Powered by CoinGecko API. Price data by CoinGecko; on-chain data provided by GeckoTerminal.",
+       "links": [
+        "https://www.coingecko.com/en/api",
+        "https://www.geckoterminal.com"
+       ]
+      },
+      "transactions": "none: no transaction was built, signed or sent",
+      "note": "check_pretrade reads public data only. It builds, signs and sends no transaction, and the caller decides what to do with the verdict."
+     },
+     "isError": false
+    }
+   },
+   "testQuote": null,
+   "ranAt": "2026-12-02T07:09:13.784Z"
+  }
+ ]
+}

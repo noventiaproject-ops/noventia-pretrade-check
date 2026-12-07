@@ -1,0 +1,13 @@
+noventia-pretrade-check
+Copyright 2026 Noventia
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Contact: support@noventia.xyz
+
+Parts of src/noventia_pretrade_check/token_impersonation.py, src/noventia_pretrade_check/solana.py and
+tests/test_normalise.py are ported from Noventia's token_impersonation prototype written on 1 December 2026
+(same copyright holder, Apache-2.0). README.md, section "Built from 1 Dec", lists the files and commits.
+
+Data the tool shows comes from CoinGecko and GeckoTerminal (Powered by CoinGecko API), the Jupiter Swap API
+and Solana mainnet. That data belongs to its sources and is not covered by this repository's license. Files
+under docs/recorded/ hold such data as read on 2 December 2026.
