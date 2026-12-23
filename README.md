@@ -44,29 +44,8 @@ public endpoints are used.
 
 ## Use it
 
-### Connect in 1 minute: the hosted server
-
-The check runs at `https://pretrade.noventia.app` (Google Cloud Run). It reads data, needs no key and no sign-up.
-Nothing to install.
-
-```bash
-curl -s https://pretrade.noventia.app/health
-curl -s 'https://pretrade.noventia.app/v1/check_pretrade?mint=HBiHPHC6JFCE3cfCrERiFnJUVTzGErhZm9RmsTtzDJUb&amount=100'
-```
-
-As an MCP server (Streamable HTTP), in your MCP client's config:
-
-```json
-{
-  "mcpServers": {
-    "noventia-pretrade-check": { "type": "http", "url": "https://pretrade.noventia.app/mcp" }
-  }
-}
-```
-
-Limits per client IP: 10 checks a minute and 300 a day; over a limit the answer is HTTP 429 with `Retry-After`.
-A call after a quiet time takes a few seconds longer while the instance starts. For more calls, run your
-own copy as shown below.
+The hosted server is off. Run the check on your own machine, as below. To run it as a service for others, see
+"Hosted server" at the end of the next section.
 
 ### On your machine
 
